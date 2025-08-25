@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة التحكم</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="brand"><a href="/">خدمات بالساعة</a></div>
+      <div class="links">
+        <a href="/book.html">حجز</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>لوحة التحكم</h1>
+    <form id="admin-login" class="form">
+      <label>كلمة مرور المدير
+        <input type="password" id="admin-pass" required placeholder="أدخل كلمة المرور">
+      </label>
+      <button class="btn" type="submit">عرض الحجوزات</button>
+    </form>
+
+    <div id="admin-area" style="display:none;">
+      <table class="table" id="bookings-table">
+        <thead>
+          <tr>
+            <th>#</th><th>الاسم</th><th>الجوال</th><th>المدينة</th><th>الخدمة</th><th>التاريخ</th><th>الوقت</th><th>الساعات</th><th>ملاحظات</th><th>الحالة</th><th>تحديث</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

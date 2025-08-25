@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حجز خدمة</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="brand"><a href="/">خدمات بالساعة</a></div>
+      <div class="links">
+        <a href="/admin.html">لوحة التحكم</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>نموذج الحجز</h1>
+    <form id="booking-form" class="form">
+      <div class="grid">
+        <label>الاسم الكامل
+          <input type="text" name="name" required>
+        </label>
+        <label>الجوال
+          <input type="tel" name="phone" required placeholder="05xxxxxxxx">
+        </label>
+        <label>المدينة
+          <select name="city" required>
+            <option value="">اختاري</option>
+            <option>الرياض</option>
+            <option>جدة</option>
+            <option>مكة</option>
+            <option>الدمام</option>
+            <option>الخبر</option>
+          </select>
+        </label>
+        <label>الخدمة
+          <select name="service" id="service" required>
+            <option value="">اختاري</option>
+            <option>تنظيف بالساعة</option>
+            <option>ضيافة</option>
+            <option>طهي</option>
+          </select>
+        </label>
+        <label>التاريخ
+          <input type="date" name="date" required>
+        </label>
+        <label>الوقت
+          <input type="time" name="time" required>
+        </label>
+        <label>عدد الساعات
+          <input type="number" min="1" max="12" name="hours" required>
+        </label>
+        <label>ملاحظات
+          <textarea name="notes" rows="3" placeholder="تفاصيل إضافية..."></textarea>
+        </label>
+      </div>
+
+      <button class="btn" type="submit">إرسال الطلب</button>
+      <p id="result" class="result"></p>
+    </form>
+  </main>
+</body>
+</html>
